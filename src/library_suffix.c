@@ -81,6 +81,8 @@ const char *Q_PlatformStringByID( const int platform )
 		return "psp";
 	case PLATFORM_PS4:
 		return "ps4";
+	case PLATFORM_QNX:
+		return "qnx";
 	}
 
 	return "unknown";
